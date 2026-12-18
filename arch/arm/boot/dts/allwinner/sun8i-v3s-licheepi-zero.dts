@@ -180,3 +180,11 @@
 		};
 	};
 };
+
+&codec {
+	allwinner,audio-routing =
+		"Speaker", "HP",
+		"MIC1", "Mic",
+		"Mic", "HBIAS";
+	status = "okay";
+};
